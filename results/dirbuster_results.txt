@@ -1,0 +1,56 @@
+DirBuster 1.0-RC1 - Report
+http://www.owasp.org/index.php/Category:OWASP_DirBuster_Project
+Report produced on Thu Jan 15 17:37:17 EST 2026
+--------------------------------
+
+http://testwebsite.com:80
+--------------------------------
+Directories found during testing:
+
+Dirs found with a 200 response:
+
+/
+/backups/
+/dev/
+/secret/
+/uploads/
+//
+//backups/
+//dev/
+//secret/
+//uploads/
+
+Dirs found with a 403 response:
+
+/icons/
+
+Dirs found with a 401 response:
+
+/admin/
+
+
+--------------------------------
+Files found during testing:
+
+Files found with a 200 responce:
+
+/index.nginx-debian.html
+/robots.txt
+/backups/site_backup.zip
+/dev/test.html
+/secret/credentials.txt
+/uploads/upload.php
+//index.nginx-debian.html
+//robots.txt
+//backups/site_backup.zip
+//dev/test.html
+//secret/credentials.txt
+//uploads/upload.php
+
+Files found with a 403 responce:
+
+/.php
+/.html
+
+
+--------------------------------

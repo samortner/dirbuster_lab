@@ -1,0 +1,14 @@
+# Ignore raw or large scan outputs
+results/*raw*
+results/*.csv
+results/*.log
+
+# Ignore OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore temporary files
+*.tmp
+*.swp
